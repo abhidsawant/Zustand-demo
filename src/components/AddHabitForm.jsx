@@ -9,8 +9,6 @@ const AddHabitForm = () => {
 
     const { habits ,addHabit } = useHabitStore();
 
-    console.log("habits", habits);
-
     const handleHabitSubmit = (e) => {
         e.preventDefault();
         if (name.trim() !== "") {
