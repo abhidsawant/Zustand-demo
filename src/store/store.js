@@ -5,7 +5,9 @@ export const useHabitStore = create(persist((set, get) => {
   return {
     habits: [],
 
-    addHabit: (name, frequency) =>
+    addHabit: (name, frequency) => {
+      let stateObj = get();
+      console.log("State Object:", stateObj);
       set((state) => {
         return {
             habits: [
@@ -19,7 +21,7 @@ export const useHabitStore = create(persist((set, get) => {
                 }
             ],
         };
-      }),
+      })},
     removeHabit: (id) => 
         set((state) => {
             return {
